@@ -29,7 +29,7 @@
   "dependencies": {
     "@idrinth-api-bench/assets": "https://github.com/idrinth-api-bench/assets",
     "css-simple-minifier": "^2.0.0",
-    "html-minifier": "^4.0.0",
+    "html-minifier": "^5.0.0",
     "http-server": "^14.1.1",
     "markmap-render": "^0.18.0",
     "terser": "^5.36.0",
